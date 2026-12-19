@@ -258,3 +258,7 @@ rtsp://111.48.34.138:1554/170000004112/HBGD1134933830009212928312052749
 rtsp://111.48.34.138:1554/170000004112/HBGD1161024782644719616300513999
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="http://kakaxi.indevs.in/LOGO/山东卫视4K.png" group-title="4K频道",山东卫视
 rtsp://111.48.34.138:1554/170000004112/HBGD1161024518465400832464405079
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="http://kakaxi.indevs.in/LOGO/江西卫视.png" group-title="4K频道",江西卫视 
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000432
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="http://kakaxi.indevs.in/LOGO/重庆卫视.png" group-title="4K频道",重庆卫视 
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000541
